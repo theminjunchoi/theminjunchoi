@@ -1,10 +1,10 @@
 
 ## 😄 Introduction
-Hi, I'm Minjun. Most of my time goes into making LLM serving faster and more reliable. I fix bugs and performance issues in open-source projects like LMCache and AIBrix, and I'm also building [pygrpc-native](https://github.com/LMCache/pygrpc-native), a Python gRPC server backed by Rust. On the side, I make things with friends and write about them on my [blog](https://minjun.blog/).
+Hi, I'm Minjun. Most of my time goes into making LLM serving faster and more reliable. I maintain [pygrpc-native](https://github.com/LMCache/pygrpc-native), a Python gRPC server backed by Rust, and fix bugs and performance issues in open-source projects like LMCache and AIBrix. On the side, I make things with friends and write about them on my [blog](https://minjun.blog/).
 
 
 ## 🌐 Open Source
-[LMCache/pygrpc-native](https://github.com/LMCache/pygrpc-native) · Drop-in Python gRPC server with its HTTP/2 layer in Rust
+[LMCache/pygrpc-native](https://github.com/LMCache/pygrpc-native) · Drop-in Python gRPC server with its HTTP/2 layer in Rust · Maintainer
 * Made it LMCache's default gRPC server and shipped it in LMCache's Docker images ([#6754](https://github.com/LMCache/LMCache/pull/6754), [#6048](https://github.com/LMCache/LMCache/pull/6048))
 * Made LMCache's gRPC transport 21% faster than ZMQ, where grpcio was 36% slower
 * Replaces `grpc.server()` in one line, with existing servicers and interceptors unchanged
