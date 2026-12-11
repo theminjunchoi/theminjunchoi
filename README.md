@@ -1,6 +1,6 @@
 ## 😄 Introduction
 
-Hi, I'm Minjun. I work on LLM inference systems, mostly on how the KV cache is stored and moved. I wrote and maintain [pygrpc-native](https://github.com/LMCache/pygrpc-native), the gRPC server that [LMCache](https://github.com/LMCache/LMCache) runs by default. I also write on my [blog](https://minjun.blog/).
+Hi, I'm Minjun. I work on LLM inference systems, mostly on how the KV cache is stored and moved. I wrote and maintain [pygrpc-native](https://github.com/LMCache/pygrpc-native), the gRPC server that [LMCache](https://github.com/LMCache/LMCache) runs by default. I also write on my [blog](https://blog.minjunchoi.dev/).
 
 ## ✏️ Academics
 
