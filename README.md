@@ -1,6 +1,6 @@
 ## 😄 Introduction
 
-Hi, I'm Minjun. I work on LLM inference systems, mostly on how the KV cache is stored and moved. I wrote and maintain [pygrpc-native](https://github.com/LMCache/pygrpc-native), the gRPC server that [LMCache](https://github.com/LMCache/LMCache) runs by default. I also write on my [blog](https://blog.minjunchoi.dev/).
+Hi, I'm Minjun. I work on LLM inference systems, mostly on how the KV cache is stored and moved. I wrote and maintain [pygrpc-native](https://github.com/LMCache/pygrpc-native), the gRPC server that [LMCache](https://github.com/LMCache/LMCache) runs by default. I also write on my [blog](https://minjun.blog/).
 
 ## ✏️ Academics
 
@@ -36,7 +36,7 @@ Also contributed to [vLLM](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+
 
 * Nexters 29th BE Member (2026.07. ~ 2026.08.)
 * Woowacourse 7th BE (2025.02. ~ 2025.11.)
-* GDGoC CAU 5th Organizer (2024.09. ~ )
+* GDGoC CAU 4th & 6th Member, 5th Organizer (2024.09. ~ )
 * CAU ZeroPage 31st Member, 32nd Vice-President (2021.03. ~ )
 
 ## 🚀 Projects
