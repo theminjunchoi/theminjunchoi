@@ -1,0 +1,50 @@
+name: Sync README to blog
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'README.md'
+  workflow_dispatch:
+
+concurrency:
+  group: sync-blog
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: profile
+
+      - uses: actions/checkout@v4
+        with:
+          repository: theminjunchoi/theminjunchoi.github.io
+          ssh-key: ${{ secrets.BLOG_DEPLOY_KEY }}
+          path: blog
+
+      - name: Copy README below the existing front matter
+        run: |
+          about=blog/contents/posts/readme.md
+          {
+            awk '{ sub(/\r$/, ""); print } /^---$/ && ++n == 2 { exit }' "$about"
+            echo
+            cat profile/README.md
+          } > about.md
+          mv about.md "$about"
+
+      - name: Push if changed
+        working-directory: blog
+        run: |
+          git add contents/posts/readme.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "about: 프로필 README 동기화"
+          git push
