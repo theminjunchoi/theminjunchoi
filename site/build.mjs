@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto"
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs"
 import { marked } from "marked"
 import icons from "./icons.mjs"
@@ -25,6 +26,10 @@ const values = {
 const html = readFileSync("site/template.html", "utf8")
   .replace(/\{\{icon:(\w+)\}\}/g, (_, name) => icons[name])
   .replace(/\{\{(\w+)\}\}/g, (_, key) => values[key])
+  .replace(/"\/(style\.css|main\.js)"/g, (_, file) => {
+    const hash = createHash("sha256").update(readFileSync(`site/${file}`)).digest("hex").slice(0, 8)
+    return `"/${file}?v=${hash}"`
+  })
 
 rmSync("_site", { recursive: true, force: true })
 mkdirSync("_site")
