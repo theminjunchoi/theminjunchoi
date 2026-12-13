@@ -29,10 +29,8 @@ main { max-width: 1180px; min-height: calc(100vh - 120px); margin: auto; padding
 .hero { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 40px; padding: 80px 0; overflow: hidden; }
 .hero > :not(.dots) { position: relative; }
 .dots { position: absolute; inset: 0; background: radial-gradient(var(--border) 1.4px, transparent 1.4px) 0 0 / 26px 26px; mask-image: radial-gradient(ellipse 120% 100% at 50% 0%, #000 18%, transparent 70%); pointer-events: none; }
-h1 { font-size: 28px; font-weight: 300; line-height: 1.32; letter-spacing: -.012em; word-break: keep-all; }
-h1 span { display: block; min-height: 1.32em; }
-#rotate::after { content: "|"; animation: blink .8s infinite; }
-@keyframes blink { 50% { opacity: 0; } }
+h1 { font-size: 40px; font-weight: 700; line-height: 1.15; letter-spacing: -.03em; }
+.tagline { margin-top: 10px; font-size: 20px; font-weight: 300; line-height: 1.4; color: var(--text2); }
 .social { display: flex; gap: 8px; margin-top: 20px; }
 .social a { display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid var(--divider); border-radius: 10px; background: var(--bg); color: var(--text3); transition: .18s; }
 .social a:hover { color: var(--accent); background: var(--accent-bg); transform: translateY(-2px); }
@@ -69,7 +67,8 @@ footer div { max-width: 1180px; margin: auto; padding: 0 32px; font: 11px "JetBr
   .bar, main, footer div { padding-left: 20px; padding-right: 20px; }
   .hero { padding: 64px 0 56px; }
   .avatar { display: none; }
-  h1 { font-size: 21px; }
+  h1 { font-size: 30px; }
+  .tagline { font-size: 17px; }
   article h2 { font-size: 19px; }
   article { font-size: 15px; }
 }

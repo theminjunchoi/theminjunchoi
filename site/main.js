@@ -4,26 +4,6 @@ document.getElementById("theme").onclick = () => {
   localStorage.setItem("theme", root.dataset.theme)
 }
 
-const phrases = ["재밌는 것을 만드는", "공상과 상상을 즐기는"]
-const el = document.getElementById("rotate")
-let phrase = 0
-let length = phrases[0].length
-let step = -1
-const tick = () => {
-  length += step
-  el.textContent = phrases[phrase].slice(0, length)
-  let delay = step > 0 ? 80 : 50
-  if (length === 0) {
-    phrase = (phrase + 1) % phrases.length
-    step = 1
-  } else if (length === phrases[phrase].length) {
-    step = -1
-    delay = 1500
-  }
-  setTimeout(tick, delay)
-}
-if (!matchMedia("(prefers-reduced-motion: reduce)").matches) setTimeout(tick, 1500)
-
 const links = [...document.querySelectorAll("aside a")]
 const headings = [...document.querySelectorAll("article h2")]
 const onScroll = () => {
