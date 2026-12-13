@@ -1,13 +1,13 @@
-## 😄 Introduction
+## Introduction
 
 Hi, I'm Minjun. I work on LLM inference systems, mostly on how the KV cache is stored and moved. I wrote and maintain [pygrpc-native](https://github.com/LMCache/pygrpc-native), the gRPC server that [LMCache](https://github.com/LMCache/LMCache) runs by default. I also write on my [blog](https://minjun.blog/).
 
-## ✏️ Academics
+## Academics
 
 * B.S. in [Computer Science and Engineering](https://cse.cau.ac.kr/main.php), Chung-Ang University (2021.03. ~ )
 * Undergraduate Researcher at [HCSLAB](https://sites.google.com/view/hcslab-cau/home), Chung-Ang University (2024.09. ~ 2025.01.)
 
-## 🌐 Open Source
+## Open Source
 
 **[LMCache/pygrpc-native](https://github.com/LMCache/pygrpc-native)** | Python gRPC server with its HTTP/2 layer in Rust | Author and Maintainer
 
@@ -27,12 +27,12 @@ Hi, I'm Minjun. I work on LLM inference systems, mostly on how the KV cache is s
 
 Also contributed to [vLLM](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+is%3Amerged+author%3Atheminjunchoi), [AIBrix](https://github.com/vllm-project/aibrix/pulls?q=is%3Apr+is%3Amerged+author%3Atheminjunchoi), [KAI-Scheduler](https://github.com/kai-scheduler/KAI-Scheduler/pulls?q=is%3Apr+is%3Amerged+author%3Atheminjunchoi), [guidellm](https://github.com/vllm-project/guidellm/pulls?q=is%3Apr+is%3Amerged+author%3Atheminjunchoi), [production-stack](https://github.com/vllm-project/production-stack/pulls?q=is%3Apr+is%3Amerged+author%3Atheminjunchoi) and [semantic-router](https://github.com/vllm-project/semantic-router/pulls?q=is%3Apr+is%3Amerged+author%3Atheminjunchoi)
 
-## 💼 Work Experience
+## Work Experience
 
 * Forward Deployed Engineer Intern at Sundosoft (2026.09. ~ )
 * Software Engineering Intern at PeopleSpace, Irvine, CA (2022.07. ~ 2022.08.)
 
-## 💻 Clubs
+## Clubs
 
 * Nexters 29th BE Member (2026.07. ~ 2026.08.)
 * Woowacourse 7th BE (2025.02. ~ 2025.11.)
