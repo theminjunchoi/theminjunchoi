@@ -38,8 +38,3 @@ Also contributed to [vLLM](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+
 * Woowacourse 7th BE (2025.02. ~ 2025.11.)
 * GDGoC CAU 4th & 6th Member, 5th Organizer (2024.09. ~ )
 * CAU ZeroPage 31st Member, 32nd Vice-President (2021.03. ~ )
-
-## 🚀 Projects
-
-* [ZZOL](https://github.com/woowacourse-teams/2025-zzol) - A luck-based party game with 300 MAU and an LLM agent that diagnoses incidents (2025.07. ~ )
-* [GAMSS](https://github.com/Nexters/GAMSS-Server) - An emotional trash can for things you can't tell anyone. (2026.07. ~ )
