@@ -36,5 +36,5 @@ Also contributed to [vLLM](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+
 
 * Nexters 29th BE Member (2026.07. ~ 2026.08.)
 * Woowacourse 7th BE (2025.02. ~ 2025.11.)
-* GDGoC CAU 4th & 6th Member, 5th Organizer (2024.09. ~ )
+* GDGoC CAU 4th & 6th Team Member, 5th Organizer (2024.09. ~ )
 * CAU ZeroPage 31st Member, 32nd Vice-President (2021.03. ~ )
