@@ -15,7 +15,7 @@ Hi, I'm Minjun. I work on LLM inference systems, mostly on how the KV cache is s
 * Made it LMCache's default gRPC server and shipped it in the official Docker images ([#6754](https://github.com/LMCache/LMCache/pull/6754), [#6048](https://github.com/LMCache/LMCache/pull/6048))
 * Released on [PyPI](https://pypi.org/project/pygrpc-native/) with prebuilt wheels for Linux and macOS
 
-**[LMCache/LMCache](https://github.com/LMCache/LMCache)** | KV cache layer for vLLM and SGLang | [68 merged PRs](https://github.com/LMCache/LMCache/pulls?q=is%3Apr+is%3Amerged+author%3Atheminjunchoi)
+**[LMCache/LMCache](https://github.com/LMCache/LMCache)** | KV cache layer for vLLM and SGLang | [70 merged PRs](https://github.com/LMCache/LMCache/pulls?q=is%3Apr+is%3Amerged+author%3Atheminjunchoi)
 
 * Published **[How gRPC in LMCache Surpassed ZMQ](https://blog.lmcache.ai/en/2026/11/23/grpc-in-lmcache-surpassed-zmq/)** on the official LMCache blog
 * Led the default transport switch from ZMQ to gRPC ([#6714](https://github.com/LMCache/LMCache/issues/6714), [#6857](https://github.com/LMCache/LMCache/pull/6857))
