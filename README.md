@@ -4,8 +4,8 @@ Hi, I'm Minjun. I work on LLM inference systems, mostly on how the KV cache is s
 
 ## Academics
 
-* B.S. in [Computer Science and Engineering](https://cse.cau.ac.kr/main.php), Chung-Ang University (2021.03. ~ )
-* Undergraduate Researcher at [HCSLAB](https://sites.google.com/view/hcslab-cau/home), Chung-Ang University (2024.09. ~ 2025.01.)
+* B.S. in [Computer Science and Engineering](https://cse.cau.ac.kr/main.php), Chung-Ang University (Mar 2021 - Present)
+* Undergraduate Researcher at [HCSLAB](https://sites.google.com/view/hcslab-cau/home), Chung-Ang University (Sep 2024 - Jan 2025)
 
 ## Open Source
 
@@ -15,7 +15,7 @@ Hi, I'm Minjun. I work on LLM inference systems, mostly on how the KV cache is s
 * Made it LMCache's default gRPC server and shipped it in the official Docker images ([#6754](https://github.com/LMCache/LMCache/pull/6754), [#6048](https://github.com/LMCache/LMCache/pull/6048))
 * Released on [PyPI](https://pypi.org/project/pygrpc-native/) with prebuilt wheels for Linux and macOS
 
-**[LMCache/LMCache](https://github.com/LMCache/LMCache)** | KV cache layer for vLLM and SGLang | [70 merged PRs](https://github.com/LMCache/LMCache/pulls?q=is%3Apr+is%3Amerged+author%3Atheminjunchoi)
+**[LMCache/LMCache](https://github.com/LMCache/LMCache)** | KV cache layer for vLLM and SGLang | [72 merged PRs](https://github.com/LMCache/LMCache/pulls?q=is%3Apr+is%3Amerged+author%3Atheminjunchoi)
 
 * Published **[How gRPC in LMCache Surpassed ZMQ](https://blog.lmcache.ai/en/2026/11/23/grpc-in-lmcache-surpassed-zmq/)** on the official LMCache blog
 * Led the default transport switch from ZMQ to gRPC ([#6714](https://github.com/LMCache/LMCache/issues/6714), [#6857](https://github.com/LMCache/LMCache/pull/6857))
@@ -29,12 +29,12 @@ Also contributed to [vLLM](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+
 
 ## Work Experience
 
-* Forward Deployed Engineer Intern at Sundosoft (2026.09. ~ )
-* Software Engineering Intern at PeopleSpace, Irvine, CA (2022.07. ~ 2022.08.)
+* Forward Deployed Engineer Intern at Sundosoft (Sep 2026 - Dec 2026)
+* Software Engineering Intern at PeopleSpace, Irvine, CA (Jul 2022 - Aug 2022)
 
 ## Clubs
 
-* Nexters 29th BE Member (2026.07. ~ 2026.08.)
-* Woowacourse 7th BE (2025.02. ~ 2025.11.)
-* GDGoC CAU 4th & 6th Team Member, 5th Organizer (2024.09. ~ )
-* CAU ZeroPage 31st Member, 32nd Vice-President (2021.03. ~ )
+* Nexters 29th BE Member (Jul 2026 - Aug 2026)
+* Woowacourse 7th BE (Feb 2025 - Nov 2025)
+* GDGoC CAU 4th & 6th Team Member, 5th Organizer (Sep 2024 - Present)
+* CAU ZeroPage 31st Member, 32nd Vice-President (Mar 2021 - Present)
